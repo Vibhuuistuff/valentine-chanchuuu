@@ -11,7 +11,7 @@ export default function Love() {
         <Integrations />
         <div className="absolute top-1/2 bg-white p-4 rounded-xl flex flex-col gap-4">
           <h1 className="pointer-events-none whitespace-pre-wrap text-pink-600 text-center text-5xl">
-            I love you so much
+             I love youuuu sooo soo soooo muchhhh merii wfieyyyy💋 💋 💋 🥰 
           </h1>
           <Link
             href="/end"
