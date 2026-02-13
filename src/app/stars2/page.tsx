@@ -9,12 +9,11 @@ import Link from "next/link";
 import ImageCursorTrail from "@/components/ui/image-cursortrail";
 
 const images = [
-  "/erika1.jpg",
-  "/erika2.jpg",
-  "/erika3.jpg",
-  "/erika4.jpg",
-  "/erika5.jpg",
-
+  "/Chanchuuu1.jpg",
+  "/Chanchuuu2.jpg",
+  "/Chanchuuu3.jpg",
+  "/Chanchuuu4.jpg",
+  "/Chanchuuu5.jpg",
 ]
 export default function Page2() {
   return (
