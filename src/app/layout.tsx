@@ -13,8 +13,8 @@ const geistMono = Geist_Mono({
 });
 
 export const metadata: Metadata = {
-  title: "Happy Valentine Erika!",
-  description: "You're so ptooey my loml",
+  title: "Happy Valentine meri pyarii Chanchuuuu",
+  description: "You're soo soo soooo cutieeee meri mommmyyy",
 };
 
 export default function RootLayout({
