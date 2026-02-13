@@ -7,7 +7,7 @@ export default function End() {
     <div>
       <main className="font-medium flex flex-col gap-4 justify-center items-center h-screen bg-pink-600">
         <h1 className="pointer-events-none whitespace-pre-wrap text-white text-center text-5xl">
-          Happy Valentine&apos;s Day Erika My LOML!
+          Happy Valentine&apos;s Day Chanchuuu Merii Wifeyyy merii jaanuu!
         </h1>
         <div className="flex flex-col gap-4 mt-10">
           <h2 className="text-white text-center">
