@@ -45,7 +45,7 @@ const SpringModal: React.FC<SpringModalProps> = ({ isOpen, setIsOpen }) => {
                                 Is this it??
                             </h3>
                             <Image
-                                src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSYF3DwC8z9EwxYEdM_E32spDt7HUApdny4TA&s"
+                                src="https://i.pinimg.com/736x/6a/f0/61/6af06148581dc6a7f04f28b069bf244a.jpg"
                                 width={1000}
                                 height={1000}
                                 alt=""
@@ -68,3 +68,4 @@ const SpringModal: React.FC<SpringModalProps> = ({ isOpen, setIsOpen }) => {
 };
 
 export default NotChocolate2;
+
